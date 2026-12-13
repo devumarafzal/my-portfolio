@@ -1,16 +1,79 @@
-# React + Vite
+# Muhammad Umar Afzal - Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio for Muhammad Umar Afzal, a React Native developer focused on building useful mobile and full-stack experiences.
 
-Currently, two official plugins are available:
+## Built with
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19
+- Vite
+- Tailwind CSS
+- Framer Motion
+- GSAP
+- Lucide React and React Icons
+- Vercel Web Analytics
 
-## React Compiler
+## Projects shown
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **BehtarFasal** - AI-powered farming assistant
+- **Snake Game** - Swipe-controlled React Native game
+- **Gym Genesis** - Gym management platform
+- **Cook Book** - Full-stack recipe application
 
-## Expanding the ESLint configuration
+## Getting started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Requirements
+
+- Node.js 18 or newer
+- npm
+
+### Installation
+
+```bash
+npm install
+```
+
+### Start the development server
+
+```bash
+npm run dev
+```
+
+Vite will provide a local development URL in the terminal.
+
+### Run linting
+
+```bash
+npm run lint
+```
+
+### Create a production build
+
+```bash
+npm run build
+```
+
+### Preview the production build
+
+```bash
+npm run preview
+```
+
+## Project structure
+
+```text
+src/
+|-- assets/              Project banners and profile image
+|-- components/          Reusable portfolio sections and UI components
+|-- pages/               Portfolio page composition
+|-- App.jsx              Application root and Vercel Analytics
+|-- App.css              Tailwind and shared styles
+`-- index.css            Global styles and animations
+public/
+`-- Muhammad_Umar_CV.pdf Public CV and static files
+```
+
+## Contact
+
+- Email: mumarafzal9@gmail.com
+- GitHub: [devumarafzal](https://github.com/devumarafzal)
+- LinkedIn: [Umar Afzal](https://www.linkedin.com/in/umar-afzal-37956b326/)
