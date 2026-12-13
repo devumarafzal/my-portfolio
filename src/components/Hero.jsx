@@ -17,16 +17,16 @@ const Hero = () => {
   return (
     <section
       id="top"
-      className="pt-20 px-4 md:px-6 lg:p-5 flex flex-col mt-20 md:mt-20 space-y-4 md:space-y-6 relative max-w-6xl mx-auto"
+      className="pt-10 px-4 md:px-6 lg:p-5 flex flex-col mt-20 md:mt-20 space-y-4 md:space-y-6 relative max-w-6xl mx-auto"
     >
       <p className="text-sm md:text-base lg:text-lg text-gray-400 font-mono">
         <span className="text-[#27CBCB]">const</span> developer ={" "}
         <span className="text-gray-300">&quot;Muhammad Umar Afzal&quot;</span>
         ;
       </p>
-      <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold leading-tight">
+      <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold leading-tight">
         React Native Developer
-      </h2>
+      </h1>
       <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-6xl font-semibold text-[#80978F] leading-tight">
         <TextType
           text={[

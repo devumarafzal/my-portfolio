@@ -2,8 +2,8 @@ import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
 import About from "../components/About";
 import Stack from "../components/Stack";
+
 import Projects from "../components/Projects";
-import Contact from "../components/Contact";
 import Footer from "../components/Footer";
 import Background from "../components/ui/Background";
 
@@ -16,7 +16,7 @@ const Portfolio = () => {
         <Hero />
       </section>
       <section id="about" className="scroll-mt-10">
-        <div className="flex flex-row items-center px-4 sm:px-6 mt-25 sm:mt-16 lg:mt-20 p-3 sm:p-5 space-x-3 max-w-6xl mx-auto">
+        <div className="flex flex-row items-center px-4 sm:px-6 mt-12 sm:mt-16 lg:mt-20 p-3 sm:p-5 space-x-3 max-w-6xl mx-auto">
           <p className="cursor-pointer text-[#27CBCB] text-sm sm:text-base">/about</p>
           <div className="bg-gray-700 h-0.5 w-full rounded-lg" />
         </div>
@@ -41,9 +41,8 @@ const Portfolio = () => {
           <p className="cursor-pointer text-[#27CBCB] text-sm sm:text-base">/contact</p>
           <div className="bg-gray-700 h-0.5 w-full rounded-lg" />
         </div>
-        <Contact />
-      </section>
       <Footer />
+      </section>
     </div>
   );
 };

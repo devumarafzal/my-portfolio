@@ -1,56 +1,112 @@
-import { Heart } from "lucide-react";
+import { Mail } from "lucide-react";
 import { motion } from "framer-motion";
+import { FaGithub, FaLinkedinIn } from "react-icons/fa";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
+  const navigate = [
+    ["Home", "top"],
+    ["About", "about"],
+    ["Stack", "stack"],
+    ["Projects", "projects"],
+    ["Contact", "contact"],
+  ];
 
   return (
-    <footer className="relative overflow-hidden px-4 sm:px-6">
-      <div className="h-px w-full bg-linear-to-r from-transparent via-gray-800 to-transparent" />
-      <div className="max-w-6xl mx-auto px-4 py-6">
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.8 }}
-          className="flex flex-col items-center gap-3 sm:gap-4"
-        >
-          <div className="text-center space-y-2">
-            <p className="text-xs text-gray-600 max-w-md">
-              Built with React Native, curiosity, and a focus on useful, reliable products.
+    <footer className="relative mx-auto max-w-6xl overflow-hidden px-4 pb-0 pt-10 sm:px-6 md:px-8">
+      <div className="flex flex-col gap-12 sm:gap-16">
+        <div>
+          <p className="max-w-4xl text-[clamp(2.6rem,7vw,6rem)] font-semibold leading-[0.9] tracking-[-0.07em] text-gray-100">
+            Let&apos;s build
+            <span className="block text-gray-500">
+              something meaningful together.
+            </span>
+          </p>
+        </div>
+
+        <div className="flex flex-col justify-between gap-8 sm:flex-row sm:items-end">
+          <div>
+            <p className="mb-3 text-xs uppercase tracking-[0.2em] text-gray-500">
+              Email
             </p>
-          </div>
-          <motion.div
-            className="flex flex-wrap justify-center items-center gap-1 sm:gap-2 text-sm text-gray-500"
-            whileHover={{ scale: 1.05 }}
-          >
-            <span>Made with</span>
-            <Heart className="w-4 h-4 text-rose-500 fill-rose-500 animate-pulse" />
-            <span>by devumarafzal</span>
-          </motion.div>
-          <div className="flex flex-wrap justify-center items-center gap-3 sm:gap-6 text-sm">
             <a
-              href="https://github.com/devumarafzal"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-gray-500 hover:text-gray-300 transition-colors"
+              href="mailto:mumarafzal9@gmail.com"
+              className="group inline-flex items-center gap-2 text-sm font-medium text-gray-200 transition-colors hover:text-[#27CBCB]"
             >
-              GitHub
+              <Mail size={15} className="text-[#27CBCB]" />
+              <span className="relative after:absolute after:-bottom-1 after:left-0 after:h-px after:w-0 after:bg-[#27CBCB] after:transition-[width] after:duration-300 group-hover:after:w-full">
+                mumarafzal9@gmail.com
+              </span>
             </a>
-            <span className="text-gray-700 hidden sm:block">•</span>
-            <button
-              onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-              className="text-gray-500 hover:text-gray-300 transition-colors"
-            >
-              Scroll to top
-            </button>
           </div>
-        </motion.div>
+
+          <div>
+            <p className="mb-3 text-xs uppercase tracking-[0.2em] text-gray-500">
+              Socials
+            </p>
+            <div className="flex items-center gap-2">
+              <a
+                href="https://www.linkedin.com/in/umar-afzal-37956b326/"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="LinkedIn"
+                className="grid h-9 w-9 place-items-center rounded-full border border-[#27CBCB]/40 bg-[#27CBCB]/10 text-gray-200 transition-all hover:-translate-y-1 hover:border-[#27CBCB] hover:bg-[#27CBCB] hover:text-[#101318]"
+              >
+                <FaLinkedinIn size={14} />
+              </a>
+              <a
+                href="https://github.com/devumarafzal"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="GitHub"
+                className="grid h-9 w-9 place-items-center rounded-full border border-[#27CBCB]/40 bg-[#27CBCB]/10 text-gray-200 transition-all hover:-translate-y-1 hover:border-[#27CBCB] hover:bg-[#27CBCB] hover:text-[#101318]"
+              >
+                <FaGithub size={16} />
+              </a>
+              <a
+                href="mailto:mumarafzal9@gmail.com"
+                aria-label="Email"
+                className="grid h-9 w-9 place-items-center rounded-full border border-[#27CBCB]/40 bg-[#27CBCB]/10 text-gray-200 transition-all hover:-translate-y-1 hover:border-[#27CBCB] hover:bg-[#27CBCB] hover:text-[#101318]"
+              >
+                <Mail size={15} />
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div className="border-t border-gray-700/80 pt-8">
+          <nav className="flex flex-wrap gap-x-6 gap-y-3 text-sm">
+            {navigate.map(([label, id]) => (
+              <a
+                key={label}
+                href={`#${id}`}
+                className="text-gray-300 transition-colors hover:text-[#27CBCB]"
+              >
+                {label}
+              </a>
+            ))}
+          </nav>
+        </div>
+
+        <div className="flex flex-col justify-between gap-3 text-xs text-gray-500 sm:flex-row">
+          <p>Available worldwide · Pakistan</p>
+          <p>© {currentYear} devumarafzal</p>
+        </div>
       </div>
-      <div className="flex flex-row justify-center items-center mb-5">
-        <p className="text-sm text-gray-500">
-          &copy; {currentYear} • All rights reserved
+
+      <motion.div
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.8, ease: "easeOut" }}
+        className="-mx-4 mt-14 h-[clamp(4rem,11vw,9rem)] overflow-hidden sm:-mx-6 md:-mx-8"
+        aria-label="Muhammad Umar Afzal"
+      >
+        <p className="text-center whitespace-nowrap text-[clamp(5rem,17vw,13rem)] font-semibold leading-[0.72] tracking-[-0.1em] text-gray-100/95">
+          DEVUMARAFZAL
         </p>
-      </div>
+      </motion.div>
+
     </footer>
   );
 };

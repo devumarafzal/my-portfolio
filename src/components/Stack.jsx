@@ -1,11 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import {
-  FaReact,
-  FaNodeJs,
-  FaGitAlt,
-  FaPython,
-} from "react-icons/fa";
+import { FaReact, FaNodeJs, FaPython } from "react-icons/fa";
 import {
   SiTypescript,
   SiTailwindcss,
@@ -13,12 +8,13 @@ import {
   SiMongodb,
   SiMysql,
   SiVercel,
-  SiRender,
   SiRailway,
-  SiExpo
+  SiExpo,
+  SiPostgresql,
+  SiFigma,
+  SiRedux,
 } from "react-icons/si";
 import { TbApi } from "react-icons/tb";
-import { MdSecurity } from "react-icons/md";
 import { RiJavascriptFill } from "react-icons/ri";
 import { BiLogoCPlusPlus } from "react-icons/bi";
 
@@ -29,24 +25,21 @@ const categories = {
     { name: "React Native", icon: <FaReact /> },
     { name: "React", icon: <FaReact /> },
     { name: "Expo", icon: <SiExpo /> },
-    { name: "Tailwind", icon: <SiTailwindcss /> },
+    { name: "NativeWind", icon: <SiTailwindcss /> },
+    { name: "Figma", icon: <SiFigma /> },
+    { name: "Redux Toolkit", icon: <SiRedux /> },
   ],
   backend: [
     { name: "Node.js", icon: <FaNodeJs /> },
     { name: "Express", icon: <SiExpress /> },
     { name: "REST APIs", icon: <TbApi /> },
-    { name: "JWT Auth", icon: <MdSecurity /> },
     { name: "Railway", icon: <SiRailway /> },
+    { name: "Vercel", icon: <SiVercel /> },
   ],
   database: [
     { name: "MongoDB", icon: <SiMongodb /> },
     { name: "MySQL", icon: <SiMysql /> },
-  ],
-  devops: [
-    { name: "GitHub", icon: <FaGitAlt /> },
-    { name: "Vercel", icon: <SiVercel /> },
-    { name: "Render", icon: <SiRender /> },
-    // { name: "AWS", icon: <FaAws /> },
+    { name: "PostgreSQL", icon: <SiPostgresql /> },
   ],
 };
 
