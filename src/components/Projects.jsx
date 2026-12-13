@@ -2,6 +2,10 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { ExternalLink } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
+import behtarFasalBanner from "../assets/BehtarFasalSmartFarmingApp.png";
+import snakeGameBanner from "../assets/snake_game_banner_with_title_1200x500.png";
+import cookbookBanner from "../assets/cookbook-banner.jpeg";
+import gymgenesisBanner from "../assets/gymgenesis.jpeg";
 
 const projects = [
   {
@@ -24,6 +28,7 @@ const projects = [
       "Machine Learning",
     ],
     github: "https://github.com/devumarafzal/BehtarFasal-FYP",
+    banner: behtarFasalBanner,
     accent: "from-emerald-400/40",
   },
   {
@@ -38,6 +43,7 @@ const projects = [
     ],
     tech: ["React Native", "Expo", "TypeScript", "Expo Router"],
     github: "https://github.com/devumarafzal/SnakeGame-ReactNative",
+    banner: snakeGameBanner,
     accent: "from-lime-400/40",
   },
   {
@@ -52,6 +58,7 @@ const projects = [
     ],
     tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Prisma", "MySQL"],
     github: "https://github.com/devumarafzal/GymGenesis2",
+    banner: gymgenesisBanner,
     accent: "from-orange-400/40",
   },
   {
@@ -73,6 +80,7 @@ const projects = [
       "PostgreSQL",
     ],
     github: "https://github.com/devumarafzal/Cook-Book",
+    banner: cookbookBanner,
     accent: "from-rose-400/40",
   },
 ];
@@ -97,12 +105,14 @@ const ProjectCard = ({ project }) => {
           " to-gray-950"
         }
       >
+        <img
+          src={project.banner}
+          alt={`${project.title} project banner`}
+          loading="lazy"
+          className="absolute inset-[-4px] h-[calc(100%+8px)] w-[calc(100%+8px)] object-cover blur-[2px] transition-transform duration-500 group-hover:scale-105"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-gray-950/90 via-gray-950/20 to-transparent" />
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_25%_20%,rgba(255,255,255,0.18),transparent_30%)]" />
-        <div className="absolute inset-0 flex items-center justify-center">
-          <span className="text-5xl font-bold text-white/10">
-            {project.title.slice(0, 2).toUpperCase()}
-          </span>
-        </div>
         <div className="absolute bottom-3 left-4">
           <h3 className="text-base sm:text-lg font-semibold text-white">
             {project.title}
